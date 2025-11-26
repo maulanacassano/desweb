@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menggunakan media Query CSS3</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        .smartphone {
+            display: none;
+        }
+        
+        /* 1. Sembunyikan logo UNS secara default */
+        .logo-desktop {
+            display: none;
+        }
+
+        /* Aturan untuk layar kecil (smartphone) */
+        @media only screen and (max-width: 428px) {
+            body {
+                background-color: yellow;
+            }
+
+            .smartphone {
+                display: block;
+            }
+        }
+        
+        /* 2. Aturan untuk layar besar (desktop) */
+        @media only screen and (min-width: 1025px) {
+            .logo-desktop {
+                display: block; /* Tampilkan logo */
+                text-align: center; /* Posisikan di tengah */
+                margin-top: 30px;
+            }
+
+            .logo-desktop img {
+                width: 200px; /* Atur ukuran lebar logo */
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <h3>Menggunakan Media Query CSS 3</h3>
+
+    <div class="smartphone">
+        <h2>Terdeteksi ukuran smartphone</h2>
+    </div>
+
+    <div class="logo-desktop">
+        <img src="download.png" alt="Logo UNS">
+    </div>
+
+</body>
+</html>
